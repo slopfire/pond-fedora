@@ -1,4 +1,4 @@
-From 15bab64f5263f39ac513340daa9d70a00b4684a0 Mon Sep 17 00:00:00 2001
+From ffde71c568646ce18332dab259e7a7f2893a17ce Mon Sep 17 00:00:00 2001
 From: DillerOFire <niktofe1@gmail.com>
 Date: Sun, 1 Nov 2026 22:50:21 +1000
 Subject: [PATCH] Add Fedora package installs and updates through DNF5

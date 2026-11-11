@@ -1,4 +1,4 @@
-From 97a8ec9612c60b8bacb13cee11994c6b6f6ed5ee Mon Sep 17 00:00:00 2001
+From b5de4141e8c30fadd43d275af67bcc8194e19fbb Mon Sep 17 00:00:00 2001
 From: DillerOFire <niktofe1@gmail.com>
 Date: Wed, 4 Nov 2026 21:26:25 +1000
 Subject: [PATCH] Preserve local Codexbar changes after upstream update
@@ -84,7 +84,7 @@ Keep the installed settings, account controls, rings and history. Adapt the them
  create mode 100644 shell/codexbar/tests/ui.test.py
 
 diff --git a/shell/Sidebar.qml b/shell/Sidebar.qml
-index 8ed2f479f6a775b1918d795777153ca42528b611..2016a657bee3ced33274fc5aac8f6df9c0a9a6a7 100644
+index bca11137c0a814b87f84915b2eb79024d9aafe91..b725bb900254c113a6b276590cdf16ef901ee991 100644
 --- a/shell/Sidebar.qml
 +++ b/shell/Sidebar.qml
 @@ -55,14 +55,30 @@ PanelWindow {
@@ -150,7 +150,7 @@ index 8ed2f479f6a775b1918d795777153ca42528b611..2016a657bee3ced33274fc5aac8f6df9
          codexbarPanel.openProvider(entry);
          if (!codexbarPanel.opened) root.togglePanel("codexbar");
        }
-@@ -268,7 +285,6 @@ PanelWindow {
+@@ -267,7 +284,6 @@ PanelWindow {
  
    Codexbar.UsagePanel {
      id: codexbarPanel
@@ -8811,7 +8811,7 @@ index 0000000000000000000000000000000000000000..a224b4bb17a1929616422d28e6542328
 +                process.kill()
 +                process.wait()
 diff --git a/shell/shell.qml b/shell/shell.qml
-index 3d7df54e3cf0aeb2a5a260f7c511a97793add5ac..e4866b081a93f56961cf4e815e2e8742ac68ba4b 100644
+index 3f22285f824a1966fb6832ba502ff789f958fbf3..b5c115729c1e6a702b24fddab463c35e25f15b3d 100644
 --- a/shell/shell.qml
 +++ b/shell/shell.qml
 @@ -9,7 +9,7 @@ import "settings" as Settings
@@ -8823,7 +8823,7 @@ index 3d7df54e3cf0aeb2a5a260f7c511a97793add5ac..e4866b081a93f56961cf4e815e2e8742
  import Pond.Wallpaper as Wallpaper
  import Pond.System
  
-@@ -89,7 +89,10 @@ ShellRoot {
+@@ -90,7 +90,10 @@ ShellRoot {
      // Runs the CLI now; the card and the drawer pick the snapshot up when it
      // lands. Bind it to a key in niri with
      //   spawn "qs" "-p" "<config>" "ipc" "call" "codexbar" "refresh"

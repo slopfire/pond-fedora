@@ -1,4 +1,4 @@
-From 81b3a17cb31c75369a88baecc26fe5cb89aa4fa2 Mon Sep 17 00:00:00 2001
+From 60e3f66d645397fee6de2d04c15522187c68a0ac Mon Sep 17 00:00:00 2001
 From: DillerOFire <niktofe1@gmail.com>
 Date: Sat, 31 Oct 2026 23:16:35 +1000
 Subject: [PATCH] Add local Codexbar integration
@@ -149,7 +149,7 @@ Subject: [PATCH] Add local Codexbar integration
  create mode 100644 shell/codexbar/tests/model.test.mjs
 
 diff --git a/shell/Sidebar.qml b/shell/Sidebar.qml
-index 6b6d606b1a3516c47dcc3a01d2caddc2f89ee618..8ed2f479f6a775b1918d795777153ca42528b611 100644
+index 3300087c8eb7467d6ab7a6a8a2bfc90ea490d2ea..bca11137c0a814b87f84915b2eb79024d9aafe91 100644
 --- a/shell/Sidebar.qml
 +++ b/shell/Sidebar.qml
 @@ -10,6 +10,7 @@ import "media" as Media
@@ -245,7 +245,7 @@ index 6b6d606b1a3516c47dcc3a01d2caddc2f89ee618..8ed2f479f6a775b1918d795777153ca4
      Installs.SidebarCard {
        id: installsCard
        width: root.cardWidth
-@@ -231,6 +266,16 @@ PanelWindow {
+@@ -230,6 +265,16 @@ PanelWindow {
      anchors.bottomMargin: Theme.sidebarOuterMargin
    }
  
@@ -7293,7 +7293,7 @@ index 0000000000000000000000000000000000000000..bf114a46e2b521575ad132e9139e673f
 +
 +console.log(`\n${passed} tests passed`);
 diff --git a/shell/shell.qml b/shell/shell.qml
-index ec7bfdc675b5da0f831e9e3bb600257167834b63..3d7df54e3cf0aeb2a5a260f7c511a97793add5ac 100644
+index a8e38f881fe9a4e72e7e9818642f3b12b433b1ff..3f22285f824a1966fb6832ba502ff789f958fbf3 100644
 --- a/shell/shell.qml
 +++ b/shell/shell.qml
 @@ -9,6 +9,7 @@ import "settings" as Settings
@@ -7304,7 +7304,7 @@ index ec7bfdc675b5da0f831e9e3bb600257167834b63..3d7df54e3cf0aeb2a5a260f7c511a977
  import Pond.Wallpaper as Wallpaper
  import Pond.System
  
-@@ -83,6 +84,14 @@ ShellRoot {
+@@ -84,6 +85,14 @@ ShellRoot {
      function close() { Settings.State.close(); }
    }
  

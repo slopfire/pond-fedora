@@ -1,4 +1,4 @@
-From 40a7fc42e6099bd7577eecaa0b2b35b6d338f2c7 Mon Sep 17 00:00:00 2001
+From c2820ca369e97f55039b6a95dfd1327471f3144f Mon Sep 17 00:00:00 2001
 From: DillerOFire <niktofe1@gmail.com>
 Date: Mon, 2 Nov 2026 15:42:05 +1000
 Subject: [PATCH] Add Fedora package search and install progress

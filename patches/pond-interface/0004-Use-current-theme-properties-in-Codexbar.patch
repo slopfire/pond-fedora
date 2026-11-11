@@ -1,4 +1,4 @@
-From 37273dcc656b1238f37af6dc24847b808068f434 Mon Sep 17 00:00:00 2001
+From f245a7a4a9963aa5267d28500147b1e4582d2fc6 Mon Sep 17 00:00:00 2001
 From: DillerOFire <niktofe1@gmail.com>
 Date: Wed, 4 Nov 2026 20:53:44 +1000
 Subject: [PATCH] Use current theme properties in Codexbar

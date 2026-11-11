@@ -1,9 +1,9 @@
 {
   "pond-interface": {
     "url": "https://github.com/bflycomputer/pond-interface.git",
-    "revision": "781b65784f79f70278a632fdd17838527be50473",
+    "revision": "9277356200ac02c5367587bc7b68a079cb2574e7",
     "branch": "fedora",
-    "tree": "e4c31a202f7c6b8bd881c105d4d08089f20b4363",
+    "tree": "67bcea7ca674839a9d1fac6d1f8082d381b28699",
     "patches": [
       "patches/pond-interface/0001-Add-local-Codexbar-integration.patch",
       "patches/pond-interface/0002-Use-IBM-Plex-Serif-for-Pond-titles.patch",
@@ -14,9 +14,9 @@
   },
   "package-manager": {
     "url": "https://github.com/bflycomputer/package-manager.git",
-    "revision": "966854877928e17188f1b1d744211cc5d5eea9fa",
+    "revision": "fe112f7e86e3eba2522ecdd27d6e668d53b40abd",
     "branch": "fedora",
-    "tree": "f30a53fe8941a2c62ebf8965bc5e76068a809e22",
+    "tree": "f451d9d7937114764c1aa1a18e38fa6d9ed32783",
     "patches": [
       "patches/package-manager/0001-Add-Fedora-package-installs-and-updates-through-DNF5.patch",
       "patches/package-manager/0002-Add-Fedora-package-search-and-install-progress.patch"
