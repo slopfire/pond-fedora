@@ -105,6 +105,16 @@ the current user's Vicinae extensions. It does not delete shell or system files.
 The system files are not tracked by RPM. This is an update workflow for the
 existing port, not a complete installer for a fresh Fedora system.
 
+`install-system` also installs the launcher defaults under
+`/usr/share/pond-fedora/vicinae.json` and a systemd user drop-in at
+`/usr/lib/systemd/user/vicinae.service.d/30-pond.conf`. The drop-in sets
+`VICINAE_OVERRIDES`, so these defaults take precedence over
+`~/.config/vicinae/settings.json` and survive settings written by the Vicinae
+UI. They place the launcher on the `overlay` layer, which is the only
+layer-shell layer that niri draws above a fullscreen window. Re-running the
+installer overwrites both files. Run `systemctl --user daemon-reload` and
+restart `vicinae.service` after the install.
+
 The wallpaper picker uses the installed controller and bundled images under
 `/usr/share/pond-interface/wallpaper`. It needs PyQt6 and `zenity`. The Fedora
 patch draws the gradient panel border with Qt 6.11 shape fills.

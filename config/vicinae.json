@@ -1,0 +1,7 @@
+{
+  "launcher_window": {
+    "layer_shell": {
+      "layer": "overlay"
+    }
+  }
+}

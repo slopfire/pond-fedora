@@ -34,6 +34,7 @@ class WorkflowTest(unittest.TestCase):
         shutil.copy2(TOOLS / 'bin/install-shell', tools / 'bin/install-shell')
         shutil.copy2(TOOLS / 'bin/install-extension', tools / 'bin/install-extension')
         shutil.copy2(TOOLS / 'bin/setup', tools / 'bin/setup')
+        shutil.copytree(TOOLS / 'config', tools / 'config')
 
     def run_command(self, *args):
         return subprocess.run(args, env=self.env, cwd=self.root, text=True,
@@ -342,6 +343,8 @@ class WorkflowTest(unittest.TestCase):
             'share/pond-interface/wallpaper/control.py',
             'share/pond-interface/wallpaper/catalog.json',
             'share/pond-interface/wallpaper/included/example.jpg',
+            'share/pond-fedora/vicinae.json',
+            'lib/systemd/user/vicinae.service.d/30-pond.conf',
         ):
             self.assertIn(installed, result.stdout)
         self.assertFalse(self.extension_target().exists())
